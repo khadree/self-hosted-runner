@@ -1,5 +1,5 @@
-# driver-runner.yml - change the runnerScaleSetName
-githubConfigUrl: "https://github.com/khadree/rideshare-driver-service"
+# trip-runner.yml - change the runnerScaleSetName
+githubConfigUrl: "https://github.com/khadree/rideshare-trip-service"
 githubConfigSecret: github-pat-secret
 
 controllerServiceAccount:
